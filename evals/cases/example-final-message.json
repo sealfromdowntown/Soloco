@@ -1,0 +1,6 @@
+{
+  "name": "example-final-message",
+  "task": "say done",
+  "recorded_responses": [{"role": "assistant", "content": "done"}],
+  "assertions": [{"type": "final_message_contains", "text": "done"}]
+}
